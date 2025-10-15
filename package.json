@@ -1,0 +1,16 @@
+{
+  "name": "com.ho-ly.package-creator",
+  "version": "0.1.0",
+  "displayName": "Package Creator",
+  "description": "A Unity Editor tool that generates a proper UPM package folder structure with manifest, asmdefs, docs and optional samples.",
+  "unity": "2021.3",
+  "author": {
+    "name": "Ho-Ly Software",
+    "email": "support@ho-ly.com",
+    "url": "https://ho-ly.com"
+  },
+  "dependencies": {
+    "com.unity.nuget.newtonsoft-json": "3.2.1"
+  },
+  "documentationUrl" : "https://ho-ly.com/products/package-creator"
+}
